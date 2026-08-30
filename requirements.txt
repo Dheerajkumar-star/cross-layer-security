@@ -1,0 +1,3 @@
+# Minimal requirements for initial skeleton
+# Add explicit dependencies later when implementing features
+dnspython>=2.4.2
